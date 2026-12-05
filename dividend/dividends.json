@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "stocks": [
     {
       "code": "005930",
@@ -300,7 +300,7 @@
       "lastExDate": "2026-03-26",
       "nextPayDate": null,
       "divRate": 7600,
-      "payoutRatioPct": 25.7,
+      "payoutRatioPct": 24.4,
       "fiveYearAvgYieldPct": 5.28,
       "trailingYieldPct": null,
       "beta": 0.29
@@ -363,7 +363,7 @@
       "lastExDate": "2025-12-29",
       "nextPayDate": null,
       "divRate": 5300,
-      "payoutRatioPct": 34,
+      "payoutRatioPct": 33.1,
       "fiveYearAvgYieldPct": 3.43,
       "trailingYieldPct": null,
       "beta": 1.04
