@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-14",
   "stocks": [
     {
       "code": "005930",
@@ -601,7 +601,7 @@
       "nextExDate": "2027-01-06",
       "nextExDateConfirmed": true,
       "lastExDate": "2026-10-06",
-      "nextPayDate": "2026-10-31",
+      "nextPayDate": "2027-01-31",
       "divRate": 6.6,
       "payoutRatioPct": 25.8,
       "fiveYearAvgYieldPct": 2.24,
@@ -633,7 +633,7 @@
       "nextExDate": "2026-12-31",
       "nextExDateConfirmed": true,
       "lastExDate": "2026-11-30",
-      "nextPayDate": "2026-12-15",
+      "nextPayDate": "2027-01-15",
       "divRate": 3.29,
       "payoutRatioPct": 222.3,
       "fiveYearAvgYieldPct": 5.1,
@@ -889,7 +889,7 @@
       "nextExDate": "2026-12-21",
       "nextExDateConfirmed": true,
       "lastExDate": "2026-09-21",
-      "nextPayDate": "2026-09-30",
+      "nextPayDate": "2026-12-31",
       "divRate": 2.88,
       "payoutRatioPct": 32.4,
       "fiveYearAvgYieldPct": 1.21,
