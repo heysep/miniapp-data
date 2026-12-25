@@ -140,9 +140,10 @@ async function fetchOne(code, [per, min, max]) {
 const results = {};
 for (const [code, spec] of Object.entries(CURRENCIES)) {
   let r = await fetchOne(code, spec);
-  if (typeof r === 'string' && r.startsWith('RETRY')) {
-    await new Promise((ok) => setTimeout(ok, 3000));
-    r = await fetchOne(code, spec); // 회차가 막 바뀐 순간이면 한 번만 다시
+  // 회차가 막 바뀐 순간이면 두 응답이 맞을 때까지 간격을 늘려 다시(3·6·9·12초)
+  for (let i = 1; i <= 4 && typeof r === 'string' && r.startsWith('RETRY'); i++) {
+    await new Promise((ok) => setTimeout(ok, 3000 * i));
+    r = await fetchOne(code, spec);
   }
   if (typeof r === 'string') fail(r.replace(/^RETRY /, ''));
   results[code] = r;

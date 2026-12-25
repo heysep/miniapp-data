@@ -26,8 +26,11 @@ jobs:
         with:
           node-version: 22
       - name: Fetch latest fx rates
+        id: fetch
+        continue-on-error: true
         run: node fx/fetch-fx.mjs
       - name: Commit & push if changed
+        if: steps.fetch.outcome == 'success'
         run: |
           # 첫 실행에는 fx.json 이 추적 전 파일이라 add 후 staged 기준으로 비교한다.
           git add fx/fx.json
@@ -40,3 +43,14 @@ jobs:
           git commit -m "data: fx auto-update ($(date -u +%Y-%m-%dT%H:%M))"
           git pull --rebase origin main
           git push
+
+      # 한 번 못 받은 것은 다음 실행이 메운다. 커밋된 값이 120시간 넘게 낡았을 때만 실패로 알린다(주말·연휴에는 고시가 없다).
+      - name: Fail only when fx is stale
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          git show HEAD:fx/fx.json | node -e "
+            const t = Date.parse(JSON.parse(require('fs').readFileSync(0, 'utf8')).updatedAt);
+            const h = (Date.now() - t) / 3600000;
+            if (!(h < 120)) { console.log('::error::환율이 ' + h.toFixed(1) + '시간째 갱신되지 않음'); process.exit(1); }
+            console.log('::warning::이번 수집은 실패, 커밋된 값은 ' + h.toFixed(1) + '시간 전 것');
+          "
