@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-29",
   "stocks": [
     {
       "code": "005930",
@@ -485,7 +485,7 @@
       "divRate": 5.92,
       "payoutRatioPct": 73,
       "fiveYearAvgYieldPct": 3.09,
-      "trailingYieldPct": 4.2,
+      "trailingYieldPct": 4.1,
       "beta": 0.31
     },
     {
@@ -509,7 +509,7 @@
       "divRate": 5.36,
       "payoutRatioPct": 80.1,
       "fiveYearAvgYieldPct": 2.65,
-      "trailingYieldPct": 2.1,
+      "trailingYieldPct": 2,
       "beta": 0.2
     },
     {
@@ -533,7 +533,7 @@
       "divRate": 4.35,
       "payoutRatioPct": 64.6,
       "fiveYearAvgYieldPct": 2.51,
-      "trailingYieldPct": 2.5,
+      "trailingYieldPct": 2.4,
       "beta": 0.33
     },
     {
@@ -637,7 +637,7 @@
       "divRate": 3.29,
       "payoutRatioPct": 222.3,
       "fiveYearAvgYieldPct": 5.11,
-      "trailingYieldPct": 5.5,
+      "trailingYieldPct": 5.4,
       "beta": 0.62
     },
     {
@@ -773,7 +773,7 @@
       "divRate": 1.11,
       "payoutRatioPct": 59.4,
       "fiveYearAvgYieldPct": 5.56,
-      "trailingYieldPct": 4.6,
+      "trailingYieldPct": 4.5,
       "beta": 0.46
     },
     {
@@ -790,9 +790,9 @@
       "color": "#B2292E",
       "logo": "M",
       "yieldPct": 5.7,
-      "nextExDate": "2026-12-28",
-      "nextExDateConfirmed": true,
-      "lastExDate": "2026-09-15",
+      "nextExDate": null,
+      "nextExDateConfirmed": false,
+      "lastExDate": "2026-12-28",
       "nextPayDate": "2027-01-11",
       "divRate": 4.44,
       "payoutRatioPct": 88.4,
