@@ -1,21 +1,9 @@
 {
-  "updatedAt": "2026-12-24T15:19:58+09:00",
+  "updatedAt": "2026-12-28T15:03:55+09:00",
   "source": "KRX 금시장 국내 금 1g (네이버 증권)",
-  "pricePerGram": 157540,
-  "prevClosePerGram": 155750,
+  "pricePerGram": 155670,
+  "prevClosePerGram": 157540,
   "history": [
-    {
-      "date": "2026-11-25",
-      "pricePerGram": 152200
-    },
-    {
-      "date": "2026-11-26",
-      "pricePerGram": 154490
-    },
-    {
-      "date": "2026-11-27",
-      "pricePerGram": 157350
-    },
     {
       "date": "2026-11-30",
       "pricePerGram": 156490
@@ -91,6 +79,10 @@
     {
       "date": "2026-12-24",
       "pricePerGram": 157540
+    },
+    {
+      "date": "2026-12-28",
+      "pricePerGram": 155670
     }
   ]
 }
