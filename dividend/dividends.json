@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "stocks": [
     {
       "code": "005930",
@@ -557,7 +557,7 @@
       "divRate": 4.28,
       "payoutRatioPct": 42.4,
       "fiveYearAvgYieldPct": 3.28,
-      "trailingYieldPct": 2.6,
+      "trailingYieldPct": 2.5,
       "beta": 0.19
     },
     {
@@ -821,7 +821,7 @@
       "divRate": 6.92,
       "payoutRatioPct": 117.4,
       "fiveYearAvgYieldPct": 3.34,
-      "trailingYieldPct": 2.4,
+      "trailingYieldPct": 2.3,
       "beta": 0.2
     },
     {
