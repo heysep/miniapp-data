@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "stocks": [
     {
       "code": "005930",
@@ -869,7 +869,7 @@
       "divRate": 9.32,
       "payoutRatioPct": 64.5,
       "fiveYearAvgYieldPct": 2.46,
-      "trailingYieldPct": 2.9,
+      "trailingYieldPct": 0.7,
       "beta": 0.91
     },
     {
